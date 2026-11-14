@@ -1,0 +1,12 @@
+Asunto: CV - Instrumentación, Control, Datos, IA | Ing. en Computación – Nicolás Pacheco
+
+{saludo} {nombre}:
+
+Te contacto porque busco incorporarme en {empresa}.
+
+Soy Ingeniero en Computación (UNLP), recientemente me mudé a Neuquén capital, con formación y experiencia en sensores, actuadores, PLC, HMI, Python, sistemas de control (PID) e IIoT/telemetría. Me interesa trabajar en un ambiente dinámico que me permita crecer profesionalmente y aportar desde el área técnica y humana profesional. Además, cuento con experiencia en inteligencia artificial y sistemas en tiempo real, un complemento altamente demandado.
+
+Adjunto mi portfolio web y mi CV. Quedo disponible para una entrevista cuando lo consideren oportuno.
+
+Saludos cordiales,
+ING Nicolás Pacheco

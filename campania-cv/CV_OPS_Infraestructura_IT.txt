@@ -1,0 +1,73 @@
+NICOLÁS PACHECO
+
+Ingeniero en Computación | Infraestructura IT | Sistemas y Redes | Soporte N2/N3
+Puesto buscado: Analista de Infraestructura y Servicios IT
+
+DATOS PERSONALES
+Nombre: Nicolás
+Apellido: Pacheco
+N° de Documento: 40624578
+CUIL: 20-40624578-1
+Nacionalidad: Argentina
+Fecha de nacimiento: 06/08/1997
+Estado civil: Soltero
+Sexo: Masculino
+Teléfono: +54 9 221 364-3760
+Correo electrónico: nicopacheco1997@gmail.com
+LinkedIn: linkedin.com/in/nico-pacheco
+Licencia de conducir: En trámite (Licencia Nacional)
+Dirección: 432 Viviendas, Tira D – Módulo 10 – 1° Piso – Dpto. 6, Cipolletti, Provincia de Río Negro, C.P. 8324
+Disponibilidad: inmediata, full-time, presencial en Neuquén; horario de lunes a sábado.
+
+PERFIL PROFESIONAL
+Ingeniero en Computación (UNLP) y Técnico Electrónico, orientado a infraestructura tecnológica, sistemas y redes. Experiencia práctica en administración de entornos Linux, despliegue y operación de servicios con Docker, bases de datos SQL, redes TCP/IP y monitoreo de sistemas en tiempo real. Resolución estructurada de incidentes, troubleshooting de conectividad y documentación de procedimientos y configuraciones. Formación técnica en yacimientos (Tecnicatura en Petróleo, en curso), con conocimiento del entorno Oil & Gas.
+
+EXPERIENCIA LABORAL
+
+Prompt Engineer — Tecnom | Octubre 2025 – Actualidad
+- Mantenimiento de 117 agentes de IA y 50 bases de conocimiento en producción: documentación de configuraciones, procedimientos y resoluciones; control de versiones y calidad del servicio.
+- Desarrollo de herramientas de monitoreo en tiempo real y análisis de datos operativos (NextJS, OpenAI API), orientadas a la detección temprana de fallas y la disponibilidad del servicio.
+- Soporte técnico y seguimiento de incidentes con clientes; comunicación de estado, diagnóstico y solución a usuarios no técnicos.
+
+Desarrollador Jr. Agentic AI — Tecnom | Mayo 2025 – Octubre 2025
+- Robustecimiento de sistemas en tiempo real e integración de herramientas automatizadas; análisis de fallas y aplicación de correcciones bajo exigencia de disponibilidad continua.
+- Despliegue y operación de servicios en entornos Linux con Docker; coordinación de cambios y validación posterior al despliegue.
+
+Programador C | Sistemas Embebidos — Proyectos académicos y autónomos | 2015 – Actualidad
+- Puesta en marcha y troubleshooting de sistemas completos (hardware, firmware y comunicaciones): diagnóstico por capas, de red y de periféricos.
+- Comunicaciones TCP/UDP, MQTT y WebSockets; verificación de conectividad y correcto intercambio de datos entre dispositivos y servidores.
+
+Ayudante Ad Honorem — Universidad Nacional de La Plata (UNLP) | 2024
+- Ayudante de cátedra de Taller de Proyecto I (Sistemas Embebidos) y Circuitos Digitales y Microcontroladores; guía, revisión y corrección de proyectos de alumnos.
+
+PROYECTOS DE INFRAESTRUCTURA Y SISTEMAS
+
+- Computación de alto rendimiento en cluster — Administración y análisis de escalabilidad sobre cluster con MPI/Pthreads en C; configuración de nodos de cómputo y red entre máquinas. (Sistemas Distribuidos y Paralelos, UNLP – 2024)
+- Monitoreo remoto industrial — Telemetría vía TCP sobre ESP32 con visualización en tiempo real en servidor NodeJS; servicio autohospedado con trazabilidad de variables de proceso. (Arquitectura Avanzada, UNLP – 2024)
+- HMI industrial con IA local — Interfaz de control para entornos críticos con Whisper autohospedado, arquitectura IoT y protocolos UDP/TCP. (Taller de Proyecto II, UNLP – 2024)
+
+HABILIDADES TÉCNICAS
+
+- Sistemas operativos: Linux (administración de servicios, scripting Bash, gestión de procesos y usuarios), Windows.
+- Virtualización y contenedores: Docker (despliegue, operación y resolución de incidentes de servicios contenedorizados); fundamentos de virtualización y sistemas distribuidos (formación universitaria).
+- Redes: TCP/IP, UDP, LAN, switching y routing (nivel académico-práctico), VPN, MQTT/WebSockets, troubleshooting de conectividad por capas.
+- Bases de datos: SQL (diseño, consultas y administración básica), MySQL/PostgreSQL, SQLite.
+- Monitoreo y disponibilidad: dashboards de monitoreo en tiempo real, análisis de datos operativos, detección temprana de fallas.
+- Programación y scripting: Python, Bash, C, NodeJS, SQL.
+- Documentación e incidentes: documentación de procedimientos, configuraciones y arquitecturas; gestión y escalamiento de incidentes; atención a cliente interno/externo.
+- Seguridad: buenas prácticas de hardening y control de accesos en servicios desplegados; gestión de credenciales y secretos en entornos de producción.
+
+FORMACIÓN ACADÉMICA
+
+- Ingeniería en Computación — Universidad Nacional de La Plata (2017–2025). Redes, sistemas operativos, sistemas distribuidos, bases de datos y arquitectura de computadoras.
+- Tecnicatura en Petróleo — en curso (iniciada 2026).
+- Técnico Electrónico — Escuela Técnica Albert Thomas (2009–2016).
+- Cursos: Python for Data Science (IBM/Coursera), Fundamentos de Power BI (Santander), Space Apps Challenge NASA (2019).
+
+DATOS COMPLEMENTARIOS
+
+- Licencia de conducir: en trámite (Licencia Nacional).
+- Disponibilidad inmediata, presencial en Neuquén; horario de lunes a sábado.
+- Matrícula profesional: en trámite.
+- Portfolio técnico: portfolio-nicopache97.vercel.app/oil
+- Competencias: capacidad analítica, proactividad, autonomía, organización de prioridades y trabajo en equipo.

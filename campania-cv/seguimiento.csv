@@ -1,0 +1,96 @@
+dia_envio,fecha,prioridad,email,empresa,tipo,nota,estado,fecha_respuesta,observaciones
+1,2026-08-24,A1,ccabello2@slb.com,SLB,persona,Reclutador directo - personalizar con nombre,enviado,,follow-up 2026-09-15 19:28 | reflote 2026-10-12 13:02
+1,2026-08-24,A1,mnones@slb.com,SLB,persona,Reclutador directo - personalizar con nombre,mail inexistente,,
+1,2026-08-24,A1,recursoshumanos@vistaenergy.com,Vista Energy,rrhh,Operadora tech-forward - destacar IIoT/IA,enviado,,auto 2026-08-24 19:32 | follow-up 2026-09-15 19:28 | reflote 2026-10-12 13:02
+1,2026-08-24,A1,juan.gendana@vistaoilandgas.com,Vista Oil & Gas,persona,Personalizar con nombre,enviado,,follow-up 2026-09-15 19:28 | reflote 2026-10-12 13:02
+1,2026-08-24,A1,recursoshumanos@vistaoilandgas.com,Vista Oil & Gas,rrhh,Idem Vista Energy,enviado,,auto 2026-08-24 19:36 | follow-up 2026-09-15 19:28 | reflote 2026-10-12 13:02
+1,2026-08-24,A1,rrhh.aco@tecpetrol.com,Tecpetrol,rrhh,Grupo Techint - area de automatizacion/digital,respondio,2026-09-21,"auto 2026-08-24 19:36 | follow-up 2026-09-15 19:28 | RRHH Cuenca Neuquina Vaca Muerta respondió 2x con mail vacío (casilla viva, posible sistema RRHH) | reenvio directo al hilo 30/09"
+1,2026-08-24,A1,cvtechintcorp@gmail.com,Techint,rrhh,Canal corporativo Techint,mail inexistente,,auto 2026-08-24 19:36 | rebotó 24/08 - casilla llena/inactiva (552)
+1,2026-08-24,A1,panamerican@pan-energy.com,Pan American Energy,rrhh,Operadora grande - destacar data/telemetria,mail inexistente,,auto 2026-08-24 19:36 | rebotó 24/08 - buzón inexistente (Exchange)
+1,2026-08-24,A1,palado@pluspetrol.net,Pluspetrol,persona,Personalizar con nombre,mail inexistente,,auto 2026-08-24 19:36 | rebote detectado 2026-08-24
+1,2026-08-24,A1,argentina.rh@exprogroup.com,Expro,rrhh,Well services con fuerte componente de datos,enviado,,auto 2026-08-24 19:36 | follow-up 2026-09-15 19:28 | reflote 2026-10-12 13:02
+1,2026-08-24,A1,fargstaffing@halliburton.com,Halliburton,rrhh,Staffing Argentina - personalizar,mail inexistente,,auto 2026-08-24 19:36 | rebotó 24/08 - undeliverable (Halliburton)
+1,2026-08-24,A1,abrilmonserrat.navarro@halliburton.com,Halliburton,persona,Personalizar con nombre,enviado,,auto 2026-08-24 19:36 | follow-up 2026-09-15 19:28 | reflote 2026-10-12 13:02
+1,2026-08-24,A1,adargelisdelcarmen.oliveromoreno@halliburton.com,Halliburton,persona,Personalizar con nombre,enviado,,auto 2026-08-24 19:36 | follow-up 2026-09-15 19:28 | reflote 2026-10-12 13:02
+1,2026-08-24,A1,karenjulia.mamani@halliburton.com,Halliburton,persona,Personalizar con nombre,mail inexistente,,auto 2026-08-24 19:36 | rebote detectado 2026-08-24
+1,2026-08-24,A1,carina.tumini@nabors.com,Nabors,persona,Drilling tech - personalizar con nombre,mail inexistente,,auto 2026-08-24 19:36 | follow-up 2026-09-15 19:28 | rebote detectado 2026-09-15
+1,2026-08-24,A1,jose.ingles@quintanawellpro.com,Quintana Wellpro,persona,Empresa tech de well services - muy buen fit,enviado,,auto 2026-08-24 19:36 | follow-up 2026-09-15 19:28 | reflote 2026-10-12 13:02
+1,2026-08-24,A1,luis.muller@tescocorp.com,Tesco Corp,persona,Automatizacion de perforacion - excelente fit,mail inexistente,,auto 2026-08-24 19:36 | follow-up 2026-09-15 19:28 | rebote detectado 2026-09-15
+1,2026-08-24,A1,hr-argentina@airdrilling.com,Air Drilling,rrhh,Personalizar,mail inexistente,,auto 2026-08-24 19:36 | follow-up 2026-09-15 20:02 | rebote detectado 2026-09-15
+1,2026-08-24,A1,alanzillotti@sanantoniointernacional.com,San Antonio Internacional,persona,Personalizar con nombre,enviado,,auto 2026-08-24 19:36 | follow-up 2026-09-15 20:02 | reflote 2026-10-12 13:02
+2,2026-08-25,A2,info@dastecsri.com.ar,Dastec,info,Automatizacion industrial - fit directo con tu perfil,mail inexistente,,auto 2026-08-25 17:15 | rebote detectado 2026-08-24
+2,2026-08-25,A2,info@sisconindustry.com,Siscon Industry,info,Sistemas de control - fit directo,enviado,,auto 2026-08-25 17:15 | follow-up 2026-09-15 19:53 | reflote 2026-10-12 13:02
+2,2026-08-25,A2,seleccion@cis-ingenieria.com,CIS Ingenieria,seleccion,Empresa de ingenieria - buen fit,enviado,,auto 2026-08-25 17:15 | follow-up 2026-09-15 19:53 | reflote 2026-10-12 13:02
+2,2026-08-25,A2,rrhh@rts-comm.com,RTS Comm,rrhh,Comunicaciones/telemetria - buen fit,enviado,,auto 2026-08-25 17:15 | follow-up 2026-09-15 19:53 | reflote 2026-10-12 13:02
+2,2026-08-25,A2,rrhh@prodeng.com.ar,Prodeng,rrhh,Ingenieria - buen fit,enviado,,auto 2026-08-25 17:15 | follow-up 2026-09-15 19:53 | reflote 2026-10-12 13:02
+2,2026-08-25,A2,amelamed@calfrac.com,Calfrac,persona,Personalizar con nombre,enviado,,auto 2026-08-25 17:15 | respuesta automatica 25/08 (fuera de oficina) | follow-up 2026-09-15 19:53 | reflote 2026-10-12 13:02
+2,2026-08-25,A2,omalfetana@calfrac.com,Calfrac,persona,Personalizar con nombre,mail inexistente,,auto 2026-08-25 17:15 | rebote detectado 2026-08-24
+2,2026-08-25,A2,recursoshumanos@calfrac.com,Calfrac,rrhh,Generico RRHH,enviado,,auto 2026-08-25 17:15 | respuesta automatica 25/08 (fuera de oficina) | follow-up 2026-09-15 19:53 | reflote 2026-10-12 13:02
+2,2026-08-25,A2,paula.schiavoni@dls-archer.com,Archer,persona,Personalizar con nombre,enviado,,auto 2026-08-25 17:15 | follow-up 2026-09-15 19:53 | reflote 2026-10-12 13:02
+2,2026-08-25,A2,lila.gibson@pecomenergia.com.ar,Pecom Energia,persona,Personalizar con nombre,enviado,,auto 2026-08-25 17:15 | follow-up 2026-09-15 19:53 | reflote 2026-10-12 13:02
+2,2026-08-25,A2,rrhh@hidrofrac.com.ar,Hidrofrac,rrhh,,mail inexistente,,auto 2026-08-25 17:15 | rebote detectado 2026-08-24
+2,2026-08-25,A2,rrhh@jacwell.com.ar,Jacwell,rrhh,,enviado,,auto 2026-08-25 17:15 | follow-up 2026-09-15 19:53 | reflote 2026-10-12 13:02
+2,2026-08-25,A2,antonella.bochio@latitud-45.com,Latitud 45,persona,Personalizar con nombre,enviado,,auto 2026-08-25 17:15 | follow-up 2026-09-15 19:53 | reflote 2026-10-12 13:02
+2,2026-08-25,B1,busquedas@consultorasidata.com.ar,Consultora Sidata,consultora,,enviado,,auto 2026-08-25 17:15 | follow-up 2026-09-15 19:53 | reflote 2026-10-12 13:02
+2,2026-08-25,B1,seleccion@dgconsultores.com.ar,DG Consultores,consultora,,mail inexistente,,auto 2026-08-25 17:15 | rebote detectado 2026-08-24
+2,2026-08-25,B1,mpd@generar.net.ar,Generar,consultora,,mail inexistente,,auto 2026-08-25 17:15 | rebote detectado 2026-08-24
+2,2026-08-25,B1,meacciola@serialrh.com,Serial RH,consultora,Personalizar con apellido,mail inexistente,,auto 2026-08-25 17:15 | rebote detectado 2026-08-24
+2,2026-08-25,B1,mrifenholz@serialrh.com,Serial RH,consultora,Personalizar con apellido,enviado,,auto 2026-08-25 17:15 | follow-up 2026-09-15 19:53 | reflote 2026-10-12 13:02
+2,2026-08-25,B1,mscastro@serialrh.com,Serial RH,consultora,Personalizar con apellido,enviado,,auto 2026-08-25 17:15 | follow-up 2026-09-16 08:48 | reflote 2026-10-12 13:02
+3,2026-08-26,B2,busquedasrrhhcv@gmail.com,Consultora (gmail),consultora,,mail inexistente,,auto 2026-08-26 09:11 | rebote detectado 2026-08-24
+3,2026-08-26,B2,laborales20@gmail.com,Consultora (gmail),consultora,,enviado,,auto 2026-08-26 09:11 | follow-up 2026-09-16 08:48 | reflote 2026-10-12 13:02
+3,2026-08-26,B2,perfilsri@gmail.com,Perfil SRI,consultora,,mail inexistente,,auto 2026-08-26 09:11 | rebote detectado 2026-08-24
+3,2026-08-26,B2,wlrrhhbusquedas@gmail.com,WL RRHH Busquedas,consultora,,enviado,,auto 2026-08-26 09:11 | follow-up 2026-09-16 08:48 | reflote 2026-10-12 13:02
+3,2026-08-26,B2,reclutamiento.rrhh.nqn@gmail.com,Reclutamiento NQN,consultora,,mail inexistente,,auto 2026-08-26 09:11 | follow-up 2026-09-16 08:48 | reflote 2026-10-12 13:02 | rebote detectado 2026-10-13
+3,2026-08-26,B2,reclutamientoservpetroleros@gmail.com,Reclutamiento Serv. Petroleros,consultora,,enviado,,auto 2026-08-26 09:11 | follow-up 2026-09-16 08:48 | reflote 2026-10-12 13:02
+3,2026-08-26,B2,seleccionrrhh711@gmail.com,Seleccion RRHH 711,consultora,,enviado,,auto 2026-08-26 09:11 | follow-up 2026-09-16 08:48 | reflote 2026-10-12 13:02
+3,2026-08-26,B2,rrhhconsultoradi@gmail.com,Consultora DI,consultora,,mail inexistente,,auto 2026-08-26 09:11 | rebote detectado 2026-08-24
+3,2026-08-26,B2,empresasdeservicios.cv@gmail.com,Empresas de Servicios,consultora,,enviado,,auto 2026-08-26 09:11 | follow-up 2026-09-16 08:48 | reflote 2026-10-12 13:02
+3,2026-08-26,B2,recursoshumanospinqn@gmail.com,RRHH PinQN,consultora,,enviado,,auto 2026-08-26 09:11 | follow-up 2026-09-16 08:48 | reflote 2026-10-12 13:02
+3,2026-08-26,B2,fcarabajal@edvsa.com,Edvsa,persona,Personalizar con apellido,enviado,,auto 2026-08-26 09:11 | follow-up 2026-09-16 08:48 | reflote 2026-10-12 13:02
+3,2026-08-26,B2,rmanfrini@edvsa.com,Edvsa,persona,Personalizar con apellido,enviado,,auto 2026-08-26 09:11 | follow-up 2026-09-16 08:48 | reflote 2026-10-12 13:02
+3,2026-08-26,B2,rrhh@edvsa.com,Edvsa,rrhh,,enviado,,auto 2026-08-26 09:11 | follow-up 2026-09-16 08:48 | reflote 2026-10-12 13:02
+3,2026-08-26,B2,gaspar.buchiniz@bivort.com.ar,Bivort,persona,Personalizar con nombre,enviado,,auto 2026-08-26 09:11 | follow-up 2026-09-16 08:48 | reflote 2026-10-12 13:02
+3,2026-08-26,B2,patricio.simoni@ahwireline.com,AH Wireline,persona,Personalizar con nombre,mail inexistente,,auto 2026-08-26 09:11 | rebote detectado 2026-08-24
+3,2026-08-26,B2,adminrrhh@opssrl.com,OPS SRL,rrhh,,mail inexistente,,auto 2026-08-26 09:11 | follow-up 2026-09-16 08:48 | reflote 2026-10-12 13:02 | rebote detectado 2026-10-12
+3,2026-08-26,B2,empleos@grupomurchison.com.ar,Grupo Murchison,rrhh,,mail inexistente,,auto 2026-08-26 09:11 | rebote detectado 2026-08-24
+3,2026-08-26,B2,argentina@majordrilling.com,Major Drilling,rrhh,Ojo: es mineria no O&G,enviado,,auto 2026-08-26 09:11 | follow-up 2026-09-16 08:48 | reflote 2026-10-12 13:02
+3,2026-08-26,B2,rrhh.cv@masserargentina.com,Masser Argentina,rrhh,,enviado,,auto 2026-08-26 09:11 | follow-up 2026-09-16 08:48 | postulacion especifica PLC/SCADA con CV orientado 10/10
+3,2026-08-26,B2,tsbanelo@tsbsa.com.ar,TSB Anelo,rrhh,Base Anelo - zona clave Vaca Muerta,enviado,,auto 2026-08-26 09:11 | follow-up 2026-09-16 08:48 | reflote 2026-10-12 13:02
+4,2026-08-27,C,postulacionesrionegro2023@gmail.com,Generica 2023,consultora,Posiblemente inactiva,enviado,,auto 2026-08-27 15:59 | follow-up 2026-09-16 08:58 | reflote 2026-10-12 13:02
+4,2026-08-27,C,recursoshumanosnqn2020@gmail.com,Generica 2020,consultora,Posiblemente inactiva,enviado,,auto 2026-08-27 15:59 | follow-up 2026-09-16 08:58 | reflote 2026-10-12 13:02
+4,2026-08-27,C,rhumanos.seleccion.2019@gmail.com,Generica 2019,consultora,Posiblemente inactiva,enviado,,auto 2026-08-27 15:59 | follow-up 2026-09-16 08:58 | reflote 2026-10-12 13:02
+4,2026-08-27,C,administracion@eygservicios.com.ar,EyG Servicios,admin,,enviado,,auto 2026-08-27 15:59 | follow-up 2026-09-16 08:58 | reflote 2026-10-12 13:02
+4,2026-08-27,C,administracion@tecfield.com.ar,Tecfield,admin,,enviado,,auto 2026-08-27 15:59 | follow-up 2026-09-16 08:58 | reflote 2026-10-13 09:11
+4,2026-08-27,C,contacto@panther-dht.com,Panther DHT,contacto,,enviado,,auto 2026-08-27 15:59 | follow-up 2026-09-16 08:58 | reflote 2026-10-13 09:11
+4,2026-08-27,C,cv@motomec.com.ar,Motomec,rrhh,,respondio,2026-08-27,auto 2026-08-27 15:59 | acuse de recibo 'Hemos recibido tu CV' | recontacto sobre hilo del acuse 13/10 con CV actualizado
+4,2026-08-27,C,gustavo.puel@loginpetsrl.com.ar,Loginpet,persona,,mail inexistente,,auto 2026-08-27 15:59 | rebote detectado 2026-08-24
+4,2026-08-27,C,hempel.americalatina@hempel.com,Hempel,rrhh,Pinturas industriales - bajo fit,enviado,,auto 2026-08-27 15:59 | follow-up 2026-09-16 08:58 | reflote 2026-10-13 09:11
+4,2026-08-27,C,info@bminspecciones.com,BM Inspecciones,info,,enviado,,auto 2026-08-27 15:59 | follow-up 2026-09-16 08:58 | reflote 2026-10-13 09:11
+4,2026-08-27,C,info@filohh.com.ar,Filo HH,info,,enviado,,auto 2026-08-27 15:59 | follow-up 2026-09-16 08:58 | reflote 2026-10-13 09:11
+4,2026-08-27,C,info@sermico.com.ar,Sermico,info,,enviado,,auto 2026-08-27 15:59 | follow-up 2026-09-16 08:58 | reflote 2026-10-13 09:11
+4,2026-08-27,C,info@spusa.com.ar,SPUSA,info,,enviado,,auto 2026-08-27 15:59 | follow-up 2026-09-16 08:58 | reflote 2026-10-13 09:11
+4,2026-08-27,C,rrhh@spusa.com.ar,SPUSA,rrhh,Mismo dominio que info@ - enviar igual,enviado,,auto 2026-08-27 15:59 | follow-up 2026-09-16 08:58 | reflote 2026-10-13 09:11
+4,2026-08-27,C,infordis@bolland.com.ar,Bolland,info,,enviado,,auto 2026-08-27 15:59 | follow-up 2026-09-16 08:58 | reflote 2026-10-13 09:11
+4,2026-08-27,C,ipgestion@ipsrl.com.ar,IP SRL,info,,enviado,,auto 2026-08-27 15:59 | follow-up 2026-09-16 08:58 | reflote 2026-10-13 09:11
+4,2026-08-27,C,linkedin@segarsa.com.ar,Segarsa,rrhh,,enviado,,auto 2026-08-27 15:59 | follow-up 2026-09-16 08:58 | reflote 2026-10-13 09:11
+4,2026-08-27,C,nbarsante@brayco.com.ar,Brayco,persona,,mail inexistente,,auto 2026-08-27 15:59 | rebote detectado 2026-08-24
+4,2026-08-27,C,pga@pgasrl.com.ar,PGA SRL,info,,mail inexistente,,auto 2026-08-27 15:59 | rebote detectado 2026-08-24
+4,2026-08-27,C,recepcion-centenario@ciati.com.ar,Ciati,recepcion,,enviado,,auto 2026-08-27 15:59 | follow-up 2026-09-16 08:58 | reflote 2026-10-13 09:11
+5,2026-08-28,C,recepcioncv.nqn@clear.com.ar,Clear,recepcion,,enviado,,auto 2026-08-28 18:06 | follow-up 2026-09-16 09:09 | reflote 2026-10-13 09:11
+5,2026-08-28,C,recursoscontratados@blokargentina.com.ar,Blok Argentina,rrhh,,enviado,,auto 2026-08-28 18:06 | follow-up 2026-09-16 09:09 | reflote 2026-10-13 09:11
+5,2026-08-28,C,rrhh@altamore.com.ar,Altamore,rrhh,,enviado,,auto 2026-08-28 18:06 | follow-up 2026-09-16 09:09 | reflote 2026-10-13 09:11
+5,2026-08-28,C,rrhh@basaa.com.ar,Basaa,rrhh,,mail inexistente,,auto 2026-08-28 18:06 | rebote detectado 2026-08-24
+5,2026-08-28,C,rrhh@ebadia.com.ar,Ebadia,rrhh,,enviado,,auto 2026-08-28 18:06 | follow-up 2026-09-16 09:09 | reflote 2026-10-13 09:11
+5,2026-08-28,C,rrhh@lacoloniasa.com.ar,La Colonia SA,rrhh,,mail inexistente,,auto 2026-08-28 18:06 | rebote detectado 2026-08-24
+5,2026-08-28,C,rrhh@nrgproppants.com,NRG Proppants,rrhh,,enviado,,auto 2026-08-28 18:06 | follow-up 2026-09-16 09:09 | reflote 2026-10-13 09:11
+5,2026-08-28,C,rrhh@rit.com.ar,RIT,rrhh,,mail inexistente,,auto 2026-08-28 18:06 | rebote detectado 2026-08-24
+5,2026-08-28,C,rrhh@tecsa-sri.com.ar,Tecsa,rrhh,,mail inexistente,,auto 2026-08-28 18:06 | rebote detectado 2026-08-24
+5,2026-08-28,C,rrhh@transmediterraneosa.com.ar,Transmediterranea,rrhh,,enviado,,auto 2026-08-28 18:06 | follow-up 2026-09-16 09:09 | reflote 2026-10-13 09:11
+5,2026-08-28,C,rrhh@tsb.com.ar,TSB,rrhh,,mail inexistente,,auto 2026-08-28 18:06 | rebote detectado 2026-08-24
+5,2026-08-28,D,slobotrico@haulotte.com,Haulotte,persona,Equipos de elevacion - bajo fit,enviado,,auto 2026-08-28 18:06 | follow-up 2026-09-16 09:09 | reflote 2026-10-13 09:11
+5,2026-08-28,D,transporte@syaallservice.com,SyA All Service,transporte,No es RRHH - ultima opcion,mail inexistente,,auto 2026-08-28 18:06 | rebote detectado 2026-08-24
+5,2026-08-28,D,ventas@gtcservicios.com,GTC Servicios,ventas,No es RRHH - ultima opcion,mail inexistente,,auto 2026-08-28 18:06 | rebote detectado 2026-08-24
+5,2026-08-28,D,ventas@serviciosindustriales-srl.com,Servicios Industriales,ventas,No es RRHH - ultima opcion,enviado,,auto 2026-08-28 18:06 | follow-up 2026-09-16 09:14 | reflote 2026-10-13 09:11
+5,2026-08-28,D,ventasnqn@hidroil.com,Hidroil,ventas,No es RRHH - ultima opcion,mail inexistente,,auto 2026-08-28 18:06 | rebote detectado 2026-08-24
+6,2026-10-12,B1,rrhh@acsasa.com,ACSA Soluciones Integrales,consultora,Contacto nuevo - busqueda FPDO Añelo,enviado,,"postulacion especifica FPDO 12/10 | rebote detectado 2026-09-15 | RECHAZO SPAM 550 5.7.3 el 12/10 - casilla VIVA, reintentar con texto distinto | RECHAZO SPAM 550 5.7.3 (casilla viva) | reenvio texto plano sin adjunto 19/10 | 2do bloqueo spam 19/10 - canal mail CERRADO, usar Instagram/web"

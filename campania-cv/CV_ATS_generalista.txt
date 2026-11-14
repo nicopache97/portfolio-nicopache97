@@ -1,0 +1,58 @@
+NICOLÁS PACHECO
+
+Ingeniero en Computación | Instrumentación y Control | Automatización Industrial | Disponibilidad 7x7, 14x7, Full-time
+Puesto deseado: Consultor IA / Diseñador de Instrumentación y Control SCADA, IoT, Redes / Analista de Datos
+
+Cipolletti, Río Negro, C.P. 8324
+Teléfono: +54 9 221 364-3760 | Correo: nicopacheco1997@gmail.com
+LinkedIn: linkedin.com/in/nico-pacheco | Portfolio: portfolio-nicopache97.vercel.app/oil
+
+PERFIL PROFESIONAL
+
+Ingeniero en Computación (UNLP) y Técnico Electrónico con experiencia en desarrollo y operación de soluciones de inteligencia artificial, análisis de datos operativos, sistemas embebidos e interfaces de monitoreo en tiempo real. Programador en C desde 2015, con conocimientos de PLC, control PID, telemetría IIoT, redes y comunicaciones industriales (TCP/IP, UDP, MQTT y WebSockets). Orientado a integrar entornos OT/IT, transformar datos en información útil para la operación y documentar soluciones técnicas. Formación en petróleo en curso y disponibilidad inmediata para base operativa, salidas a yacimiento y esquemas rotativos.
+
+EXPERIENCIA PROFESIONAL
+
+Prompt Engineer — Tecnom | Octubre 2025 – Actualidad
+- Mantenimiento y evolución de 117 agentes de IA y 50 bases de conocimiento en producción.
+- Documentación de configuraciones, procedimientos y resoluciones; control de versiones y calidad del servicio.
+- Desarrollo de herramientas para monitoreo en tiempo real y análisis de datos operativos con Next.js y OpenAI API.
+
+Desarrollador Jr. Agentic AI — Tecnom | Mayo 2025 – Octubre 2025
+- Desarrollo de arquitecturas multiagente, robustecimiento de sistemas en tiempo real e integración de herramientas automatizadas.
+- Implementación de soluciones para análisis de datos, automatización de procesos y mejora de la disponibilidad operativa.
+
+Programador C | Sistemas Embebidos — Proyectos académicos y autónomos | 2015 – Actualidad
+- Programación de microcontroladores ARM Cortex-M4/M0 y ESP32 para sensores, actuadores, comunicaciones y sistemas de control.
+- Integración de hardware y software, pruebas funcionales y diagnóstico de fallas.
+
+Ayudante Ad Honorem — Universidad Nacional de La Plata (UNLP) | 2024
+- Guía de estudiantes en Taller de Proyecto I (Sistemas Embebidos) y Circuitos Digitales y Microcontroladores.
+- Revisión de proyectos y explicación de programación en C, ARM Cortex-M4/M0, sensores, actuadores y sistemas de control.
+
+PROYECTOS TÉCNICOS DESTACADOS
+
+- Monitoreo remoto y control PID industrial — Control de lazo cerrado con compensación, sensado de variables de proceso y telemetría TCP sobre ESP32; visualización en tiempo real con Node.js. Arquitectura Avanzada, UNLP (2024).
+- HMI industrial con control por voz — Interfaz para control de entornos críticos con Whisper IA local, arquitectura IoT y protocolos UDP/TCP. Taller de Proyecto II, UNLP (2024).
+- Sistemas embebidos en C — Programación sobre Cortex-M4/M0 (Edu-CIAA-NXP), diseño de dos PCB e integración de sensores y actuadores. Taller de Proyecto I, UNLP (2023).
+- Computación de alto rendimiento — Análisis de escalabilidad con MPI y Pthreads en C sobre clúster. Sistemas Distribuidos y Paralelos, UNLP (2024).
+
+HABILIDADES TÉCNICAS
+
+- Inteligencia artificial y datos: OpenAI API, arquitecturas multiagente, bases de conocimiento, análisis de datos operativos, Power BI y dashboards.
+- Instrumentación y control: sensores y actuadores, PLC Logo Siemens, control PID, lógica de control, I/O digitales y analógicas, puesta en marcha y matriz causa-efecto.
+- SCADA, HMI e IIoT: interfaces HMI, monitoreo en tiempo real, telemetría y visualización de variables de proceso con Node.js, WebSockets y React/Next.js.
+- Redes y comunicaciones: TCP/IP, TCP/UDP, MQTT, WebSockets, DNS/DHCP, sensado remoto y diagnóstico de conectividad.
+- Programación: C, Python, JavaScript/Node.js, SQL y Bash; control de versiones con Git.
+- Bases de datos e infraestructura: SQL Server, PostgreSQL, MySQL/MariaDB, Linux, Docker, VMware, VirtualBox, Windows Server, Active Directory y Microsoft 365.
+- Sistemas embebidos e instalaciones: ESP32, ARM Cortex-M4/M0, montaje, cableado y verificación de instalaciones eléctricas, tableros y cuadros de control.
+
+FORMACIÓN ACADÉMICA
+
+- Ingeniería en Computación — Universidad Nacional de La Plata | 2017 – 2025
+- Técnico Electrónico — Escuela Técnica Albert Thomas | 2009 – 2016
+- Tecnicatura en Petróleo — En curso, iniciada en 2026
+
+FORMACIÓN COMPLEMENTARIA
+
+Python for Data Science — IBM/Coursera | Fundamentos de Power BI — Santander | Space Apps Challenge — NASA (2019) | Curso CNC: fresado y torno (2014)

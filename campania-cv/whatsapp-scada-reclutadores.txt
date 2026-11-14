@@ -1,0 +1,25 @@
+# Mensajes WhatsApp – postulación Especialista SCADA-Ignition (AESA, Neuquén)
+
+Reclutadores: 2 contactos directos (reemplazar [Nombre]).
+Objetivo: presentar la postulación, pedir referido/derivación y adelantar la pretensión.
+Adjuntar junto al mensaje: CV_nicopacheco1997_SCADA.pdf
+Portfolio: https://portfolio-nicopache97.vercel.app/oil
+
+---
+
+## Variante 1 – si le escribís por primera vez o hace tiempo que no hablan
+
+Hola [Nombre], ¿cómo estás? Soy Nicolás Pacheco, Ing. en Computación (UNLP), recién recibido y viviendo en Cipolletti. Vi la búsqueda de Especialista en SCADA-Ignition para AESA en Neuquén y me postulé. Mi perfil: automatización y control (PLC, HMI, SCADA, PID), telemetría, Python y SQL para reportes operativos, y base de Técnico Electrónico. ¿Me ayudás con un referido o me derivás con quien lleva la búsqueda? Te paso mi CV y pretensión: $6.300.000 bruto. ¡Gracias!
+
+## Variante 2 – si ya tienen trato / es más informal
+
+Hola [Nombre]! ¿Todo bien? Te escribo porque me quiero postular a la búsqueda de Especialista SCADA-Ignition que está circulando para AESA (Neuquén). Soy Ing. en Computación, técnico electrónico de base, con experiencia en PLC/HMI/SCADA, telemetría y Python+SQL. Ya mandé mail pero quería acercártelo por si podés referirme. Pretensión: $6,3M bruto. ¿Le puedo mandar mi CV? Gracias!!
+
+---
+
+## Notas de uso
+
+- Adjuntá el PDF apenas mandes el mensaje (o en el mismo mensaje si la app lo permite): evita el ida y vuelta.
+- Si preguntan por experiencia en Ignition puntualmente: ser honesto, "tengo base sólida en SCADA/HMI y sistemas de control, y me estoy focalizando en Ignition" — solo si es cierto; ofrecé demo o portfolio.
+- Pretensión: $6.300.000 bruto (relación de dependencia). Si quieren rango: $6,0–6,5 M.
+- Los dos mensajes quedan en una sola burbuja de WhatsApp (sin saltos de línea raros); copialos tal cual.
