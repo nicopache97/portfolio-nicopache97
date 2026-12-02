@@ -27,7 +27,7 @@ export function HeroSection() {
                                     Ing. en Computación
                                 </Badge>
                                 <Badge variant="outline" className="text-xs w-fit border-primary/30 text-primary">
-                                    {mode === "oil" ? hero.status : "Disponible"}
+                                    {hero.status}
                                 </Badge>
                             </div>
                         </div>

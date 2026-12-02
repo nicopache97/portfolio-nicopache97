@@ -71,7 +71,7 @@ export default function RootLayout({
                 },
                 "worksFor": {
                     "@type": "Organization",
-                    "name": "Tecnom"
+                    "name": "Tecfield"
                 },
                 "sameAs": [
                     "https://github.com/nicopache97",

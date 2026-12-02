@@ -98,7 +98,7 @@ export const defaultPortfolio: PortfolioData = {
         languages: ["C", "Python", "NodeJS", "NextJS", "SQL", "Ruby On Rails"],
         devops: ["Docker", "Vercel", "Linux", "Bash Script", "GitHub Actions"],
         ai: ["Prompt Engineering", "Autonomous Agents", "LangChain", "MCP", "N8N", "OpenAI API", "Whisper IA", "Data Analysis"],
-        embedded: ["IoT", "ESP32", "Wemos D1", "Edu-CIAA-NXP", "PLC Logo", "PID", "Sistemas de Control"],
+        embedded: ["IoT", "ESP32", "Wemos D1", "Edu-CIAA-NXP", "PLC Siemens / Schneider / Rockwell", "SCADA iFIX", "FAT & SAT", "PID", "Sistemas de Control"],
     },
     expertiseCards: [
         {
@@ -253,7 +253,7 @@ export const oilPortfolio: PortfolioData = {
         languages: ["Python", "SQL", "C", "NodeJS", "NextJS", "Bash Script"],
         devops: ["Docker", "Linux", "CI/CD", "Vercel", "GitHub Actions"],
         ai: ["Industrial AI", "Predictive Analytics", "Prompt Engineering", "Agentic AI", "LangChain", "Data Analysis", "Power BI"],
-        embedded: ["IIoT", "ESP32", "Sistemas de Control PID", "PLC Logo", "Protocolos Industriales (TCP/UDP)", "Telemetría"],
+        embedded: ["IIoT", "ESP32", "Sistemas de Control PID", "PLC Siemens / Schneider / Rockwell", "SCADA iFIX", "FAT & SAT", "Protocolos Industriales (TCP/UDP)", "Telemetría"],
     },
     expertiseCards: [
         {
@@ -350,10 +350,23 @@ export const oilPortfolio: PortfolioData = {
 
 export const experience: Experience[] = [
     {
+        role: "Configurador de Sistemas PLC & SCADA",
+        company: "Tecfield",
+        period: "Nov 2026 - Actualidad",
+        current: true,
+        description: "Configuración de sistemas de control industrial y pruebas de aceptación de tableros.",
+        items: [
+            "Configuración de PLCs Siemens, Schneider Electric y Rockwell",
+            "Configuración de sistemas SCADA iFIX",
+            "Configuración de tableros y pruebas FAT (Factory Acceptance Test)",
+            "Pruebas SAT (Site Acceptance Test) en sitio",
+        ],
+    },
+    {
         role: "Prompt Engineer",
         company: "Tecnom",
-        period: "Oct 2025 - Actualidad",
-        current: true,
+        period: "Oct 2025 - Nov 2026",
+        current: false,
         description: "Responsable de la creación y optimización de prompts para sistemas de IA conversacional.",
         items: [
             "Creación completa de prompts de OB para nuevos clientes",
@@ -403,6 +416,7 @@ export const education: Education[] = [
 ];
 
 export const courses: string[] = [
+    "Formación inicial en PLC Siemens, Schneider Electric, Rockwell y SCADA iFIX - Tecfield (2026)",
     "Space Apps Challenge - NASA (2019)",
     "Python for Data Science, AI and Development - IBM/Coursera (2024)",
     "Seminario Blockchain Industria 3.0 - CPCIBA y UPCN (2018)",
