@@ -1,0 +1,61 @@
+NICOLÁS PACHECO
+
+Ingeniero en Computación | Mejora y Automatización de Procesos | Inteligencia Artificial Aplicada | Análisis de Datos
+
+Cipolletti, Río Negro, C.P. 8324
+Teléfono: +54 9 221 364-3760 | Correo: nicopacheco1997@gmail.com
+LinkedIn: linkedin.com/in/nico-pacheco | GitHub: github.com/nicopache97 | Portfolio: portfolio-nicopache97.vercel.app/oil
+
+PERFIL PROFESIONAL
+
+Ingeniero en Computación (UNLP) con experiencia en automatización de procesos e inteligencia artificial aplicada a operaciones reales. En Tecnom estandaricé el proceso de creación de prompts de punta a punta, operé 117 agentes de IA y 50 bases de conocimiento en producción para 17 clientes, y desarrollé herramientas de métricas e indicadores para medir desempeño y priorizar mejoras con datos. Hoy configuro sistemas PLC y SCADA en la industria energética bajo procedimientos formales de aceptación (FAT/SAT). Perfil analítico, autónomo y orientado a la mejora continua: relevar procesos, medir la fricción, cuestionar prácticas establecidas con datos y acompañar las soluciones hasta su adopción.
+
+EXPERIENCIA PROFESIONAL
+
+Configurador de Sistemas PLC & SCADA — Tecfield | Noviembre 2026 – Actualidad
+- Configuración de PLCs Siemens, Schneider Electric y Rockwell, y de sistemas SCADA iFIX, para proyectos de la industria energética.
+- Ejecución de pruebas de aceptación FAT y SAT bajo procedimientos estandarizados, con documentación y controles formales de calidad.
+- Trabajo con normativa técnica y protocolos propios de entornos industriales regulados.
+
+Prompt Engineer — Tecnom | Octubre 2025 – Noviembre 2026
+- Estandarización del proceso de creación de prompts de punta a punta: de la necesidad del cliente al agente en producción, reduciendo pasos y trabajo manual.
+- Operación y mejora continua de 117 agentes de IA y 50 bases de conocimiento en producción para 17 clientes.
+- Relevamiento de necesidades con clientes y definición de casos de uso de IA junto a los equipos de desarrollo, acompañando cada solución hasta su adopción.
+- Documentación de configuraciones, procedimientos y resoluciones; control de versiones y calidad del servicio.
+
+Desarrollador Jr. Agentic AI — Tecnom | Mayo 2025 – Octubre 2025
+- Desarrollo de arquitecturas multi-agente y workflows automatizados para procesos de atención al cliente.
+- Creación de herramientas de análisis de feedback y métricas para medir el desempeño de los sistemas y priorizar mejoras con datos.
+- Automatización de tareas manuales mediante integración de APIs y orquestación de flujos (N8N).
+
+Prácticas Profesionalizantes en IA — Tecnom | 2025
+- Clasificación y análisis de conversaciones e imágenes con inteligencia artificial.
+- Desarrollo de indicadores estadísticos sobre chats reales para la toma de decisiones y el ajuste de los sistemas.
+
+Ayudante Ad Honorem — Universidad Nacional de La Plata (UNLP) | 2024
+- Guía de estudiantes y revisión de proyectos en Taller de Proyecto I y Circuitos Digitales y Microcontroladores; comunicación técnica con distintos perfiles.
+
+PROYECTOS DESTACADOS
+
+- Sistema de Indicadores en Conversaciones — Tablero con clasificación multimodal e indicadores estadísticos para medir el desempeño de sistemas de IA y priorizar ajustes. Tecnom (2025).
+- Control por voz con Home Assistant — Automatización de tareas con Whisper IA local y arquitectura IoT (Docker, WebSocket, UDP). Taller de Proyecto II, UNLP (2024).
+- Sistema de Recomendación — Aplicación fullstack dockerizada con análisis de datos sobre 14 características (Python, SQL, FastAPI). Proyecto personal (2025).
+- AlquilApp — WebApp Ruby on Rails desarrollada con metodología Scrum y rotación de Scrum Master. Ingeniería de Software, UNLP (2022).
+
+HABILIDADES
+
+- Mejora y análisis de procesos: relevamiento y documentación de procedimientos, estandarización, definición de indicadores (frecuencia, tiempos, calidad), análisis de causa raíz, metodologías ágiles (Scrum).
+- Datos y medición: Python, SQL, Power BI, dashboards en tiempo real, análisis de datos operativos y de feedback de usuarios.
+- Automatización e inteligencia artificial: OpenAI API, LangChain, arquitecturas multi-agente, N8N, Whisper IA, bases de conocimiento / RAG.
+- Desarrollo e infraestructura: NextJS/React, FastAPI, NodeJS, Docker, Linux, Bash, Git, GitHub Actions.
+- Contexto industrial: PLC Siemens / Schneider / Rockwell, SCADA iFIX, pruebas FAT & SAT, telemetría IIoT.
+- En formación activa: plataformas ITSM (ServiceNow) y marcos de referencia ITIL y Lean Six Sigma.
+
+FORMACIÓN ACADÉMICA
+
+- Ingeniería en Computación — Universidad Nacional de La Plata | 2017 – 2025
+- Técnico Electrónico — Escuela Técnica Albert Thomas | 2009 – 2016
+
+FORMACIÓN COMPLEMENTARIA
+
+Formación en PLC Siemens, Schneider Electric, Rockwell y SCADA iFIX — Tecfield (2026) | IALABS: Energía y Logística — Polo Tecnológico (2026) | Fundamentos de Power BI — Santander Open Academy (2025) | Python for Data Science, AI and Development — IBM/Coursera (2024) | Space Apps Challenge — NASA (2019)
